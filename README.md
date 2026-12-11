@@ -4,12 +4,7 @@
 
 Splitly is a full-stack group expense-tracking application. Users create groups, add members, record shared expenses, split costs equally, see each member's balance, and get suggestions on who should pay whom to clear all debts.
 
-## Screenshots
 
-![Dashboard](screenshots/dashboard.png")
-![Expenses](screenshots/expenses.png)
-![Balances](screenshots/balances.png)
-![Settlements](screenshots/settlements.png)
 
 ## Features
 
